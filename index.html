@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>集成展示</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 class="title">计科2303张欣成品展示</h1>
+        </div>
+        <div class="cards-container">
+            <!-- 在线测验卡片 -->
+            <div class="card" onclick="navigateTo('quiz/index.html')">
+                <div class="card-image">
+                    <img src="quiz.png" alt="在线测验截图"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">quiz-game</h3>
+                </div>
+            </div>
+
+            <!-- 待办事项卡片 -->
+            <div class="card" onclick="navigateTo('todo/index.html')">
+                <div class="card-image">
+                    <img src="todo.png" alt="待办事项截图"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">todo-app</h3>
+                </div>
+            </div>
+
+            <!-- 注册表单卡片 -->
+            <div class="card" onclick="navigateTo('register/index.html')">
+                <div class="card-image">
+                    <img src="register.png" alt="用户注册截图"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">form-validator</h3>
+                </div>
+            </div>
+
+        
+            <!-- 密码生成器卡片 -->
+            <div class="card" onclick="navigateTo('password/index.html')">
+                <div class="card-image">
+                    <img src="password.png" alt="密码生成器截图"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">password-generator</h3>
+                </div>
+            </div>
+
+            <!-- 食谱卡片 -->
+            <div class="card" onclick="navigateTo('recipe/index.html')">
+                <div class="card-image">
+                    <img src="recipe.png" alt="食谱推荐截图"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">recipe-finder</h3>
+                </div>
+            </div>      
+        </div>
+    </div>
+
+    <script>
+        function navigateTo(path) {
+            console.log('正在跳转到:', path);
+            window.location.href = path;
+        }
+    </script>
+</body>
+</html>
